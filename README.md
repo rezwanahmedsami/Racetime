@@ -9,6 +9,16 @@ All data stays on the computer, and no internet connection is needed.
 
 ---
 
+## Video walkthrough
+
+A full race day, from creating the marathon to exporting results (about 3½ minutes, captioned, no sound).
+
+[![Watch the RaceTime walkthrough](docs/walkthrough-preview.jpg)](docs/racetime-walkthrough.mp4)
+
+*Recorded from the app's interface with sample data and a demo backend.*
+
+---
+
 ## Race-day workflow
 
 1. **Marathons → New marathon.** Enter the name, date, location, distance (km) and organizer.
