@@ -51,7 +51,7 @@ export function Field({ label, hint, children, className }: { label: string; hin
 export const inputCls =
   'h-10 rounded-lg border border-slate-200 bg-white px-3 text-sm text-slate-900 placeholder:text-slate-400 outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100';
 export function Input(p: React.InputHTMLAttributes<HTMLInputElement> & { ref?: React.Ref<HTMLInputElement> }) {
-  return <input {...p} className={cx(inputCls, !/(^|\s)w-/.test(p.className ?? '') && 'w-full', p.className)} />;
+  return <input autoComplete="off" {...p} className={cx(inputCls, !/(^|\s)w-/.test(p.className ?? '') && 'w-full', p.className)} />;
 }
 export { Select } from './Select';
 

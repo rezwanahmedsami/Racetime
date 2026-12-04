@@ -32,6 +32,7 @@ export function Select({ value, onChange, children, className, size = 'md', titl
   const open = pos !== null;
 
   const show = () => {
+    btn.current!.focus();
     const r = btn.current!.getBoundingClientRect();
     const height = Math.min(options.length * ROW + 12, 300);
     const up = r.bottom + height + 8 > window.innerHeight && r.top > height;

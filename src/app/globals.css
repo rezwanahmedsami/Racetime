@@ -36,3 +36,6 @@ input, textarea, select, td, .selectable { user-select: text; }
   body > *:not(#print-root) { display: none !important; }
   #print-root { display: block !important; }
 }
+
+input[type='number'] { appearance: textfield; -moz-appearance: textfield; }
+input::-webkit-inner-spin-button, input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }

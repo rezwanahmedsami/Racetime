@@ -8,6 +8,7 @@ import { api, errMsg, Gender, Runner, RunnerInput, RunnerStatus } from '@/lib/ap
 import { useStore } from '@/lib/store';
 import { bibKey, categoriesOf } from '@/lib/results';
 import { Badge, Button, Card, cx, Empty, Field, GenderBadge, Input, Modal, PageHeader, Select, useUI } from '../ui';
+import { Combobox } from '../Pickers';
 
 const blank: RunnerInput = { bib: '', name: '', gender: 'Male', category: '', phone: '', email: '', club: '' };
 
@@ -78,8 +79,7 @@ function RunnerForm({ open, edit, onClose }: { open: boolean; edit: Runner | nul
           <Input ref={nameRef} required value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} />
         </Field>
         <Field label="Category" hint="Optional, e.g. Open, Veteran 40+, U18">
-          <Input list="cats" value={f.category} onChange={(e) => setF({ ...f, category: e.target.value })} />
-          <datalist id="cats">{cats.map((c) => <option key={c} value={c} />)}</datalist>
+          <Combobox value={f.category} onChange={(category) => setF({ ...f, category })} options={cats} />
         </Field>
         <Field label="Club / team" hint="Optional">
           <Input value={f.club} onChange={(e) => setF({ ...f, club: e.target.value })} />

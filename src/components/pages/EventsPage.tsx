@@ -6,6 +6,7 @@ import { api, errMsg, EventInput, RaceEvent } from '@/lib/api';
 import { useStore } from '@/lib/store';
 import { fmtDateTime, raceState } from '@/lib/results';
 import { Badge, Button, Card, Empty, Field, Input, Modal, PageHeader, Select, useUI } from '../ui';
+import { DatePicker } from '../Pickers';
 
 export function EventFormModal({ open, onClose, edit }: { open: boolean; onClose: () => void; edit?: RaceEvent | null }) {
   const { events, refresh } = useStore();
@@ -58,7 +59,7 @@ export function EventFormModal({ open, onClose, edit }: { open: boolean; onClose
           <Input autoFocus required value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} placeholder="e.g. Fenchuganj Mini Marathon 2026" />
         </Field>
         <Field label="Date">
-          <Input type="date" value={f.eventDate} onChange={(e) => setF({ ...f, eventDate: e.target.value })} />
+          <DatePicker value={f.eventDate} onChange={(eventDate) => setF({ ...f, eventDate })} />
         </Field>
         <Field label="Distance (km)" hint="Used for pace per km">
           <Input type="number" min={0.1} step={0.1} value={f.distanceKm} onChange={(e) => setF({ ...f, distanceKm: e.target.value as unknown as number })} />
