@@ -357,8 +357,10 @@ fn restore_record(st: State<AppState>, id: i64) -> R<Record> {
 
 // ---------------- windows ----------------
 
+// Must stay `async`: on Windows, creating a window from a synchronous command
+// deadlocks WebView2 (blank window, then "Not responding").
 #[tauri::command]
-fn open_display(app: AppHandle) -> R<()> {
+async fn open_display(app: AppHandle) -> R<()> {
     if let Some(w) = app.get_webview_window("display") {
         let _ = w.unminimize();
         let _ = w.show();

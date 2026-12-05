@@ -60,9 +60,9 @@ Keyboard: `Ctrl+1…6` switches pages · `Enter` saves · `Esc` clears · `F2` m
 
 Download the installer from the GitHub Release and double-click it:
 
-- **Windows:** `RaceTime_1.0.0_x64-setup.exe`. It installs for the current user with no admin rights and
+- **Windows:** `RaceTime_1.0.1_x64-setup.exe`. It installs for the current user with no admin rights and
   includes the WebView2 runtime, so it works **offline** (`webviewInstallMode: offlineInstaller`).
-- **macOS:** `RaceTime_1.0.0_aarch64.dmg` (Apple Silicon) or `_x64.dmg` (Intel).
+- **macOS:** `RaceTime_1.0.1_aarch64.dmg` (Apple Silicon) or `_x64.dmg` (Intel).
 
 ## Building
 
